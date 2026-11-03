@@ -2,6 +2,8 @@
 
 Modernized **ESPHome configuration, Home Assistant control examples, and additional 3D-printable frame designs** for the excellent **Yet Another Smart Vent** project created by BrobstonCreations.
 
+[Full YouTube Demo Video](https://youtu.be/EJ3z8xK9Kno?si=7GWE-0Gj3XY2srYT)
+
 > **Important:** I did not create the original Yet Another Smart Vent hardware or mechanical vent design. This repository is a companion to that project and contains my own additions along with an updated ESPHome configuration for current versions of ESPHome.
 
 ## Original Project
