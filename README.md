@@ -55,6 +55,8 @@ Think of this as a **modern companion to the original project**, not a replaceme
 
 # Updated ESPHome Configuration
 
+[Project walkthrough](https://pipbuilds.com/projects/smart-vent/) · [Example configuration](firmware/example-smart-vent.yaml) · [Common configuration](firmware/common/yet-another-smart-vent-base.yaml) · [Automation example](ExampleAutomations/HVACVentAutomation.yaml)
+
 The original Yet Another Smart Vent includes an ESPHome configuration for controlling the vent.
 
 Since that configuration was created, ESPHome has gone through a number of changes. When I built my vents, portions of the original configuration needed to be updated before they would work properly with a current ESPHome installation.
@@ -112,13 +114,12 @@ For the louvers, gears, servo mechanism, electronics mounting, assembly instruct
 
 https://github.com/BrobstonCreations/yet-another-smart-vent
 
-## Available Frame Sizes see 3d Print folder for STL files. 
+## Printable frame sizes
 
-<!-- Add your actual frame sizes here -->
+Choose the left and right files for the same size in [3dprintFrames](3dprintFrames/).
 
-- 4X10
-- 6x12
-- TBD
+- 4 × 10 · [Left](3dprintFrames/Frame%204x10%20vent%20-%20Left.stl) · [Right](3dprintFrames/Frame%204x10%20vent%20Right.stl)
+- 6 × 12 · [Left](3dprintFrames/Frame%206x12%20vent%20Left.stl) · [Right](3dprintFrames/Frame%206x12%20vent%20Right.stl)
 
 Additional sizes may be added as I install more vents.
 
@@ -171,4 +172,4 @@ This repository contains work covered by multiple licenses because it includes b
 
 Copyright and licensing for material originating from BrobstonCreations remain with the original project and its contributors.
 
-See [LICENSE.md](LICENSE.md) for complete licensing and attribution information.
+See [License.md](License.md) for complete licensing and attribution information.
